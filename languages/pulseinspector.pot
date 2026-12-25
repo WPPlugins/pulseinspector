@@ -1,0 +1,2190 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PulseInspector 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: \n"
+"X-Domain: pulseinspector\n"
+
+#: pulseinspector.php:54
+msgid "PulseInspector requires PHP %1$s or higher and WordPress %2$s or higher."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:123
+#: includes/Admin/AdminPage.php:124
+#: includes/Admin/AdminPage.php:707
+msgid "PulseInspector"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:171
+msgid "Waiting for traffic data"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:172
+msgid "Enable Load Radar and browse a few pages; hourly buckets appear here with zero per-hit DB writes."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:173
+msgid "No PHP/RAM samples yet"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:174
+msgid "Passive sampling records 1 in N visits without adding load. Lower the sampling rate to see data faster."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:175
+msgid "Traffic, bots, and blocked load chart"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:176
+msgid "Average PHP generation time and peak RAM chart"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:177
+#: includes/Admin/HealthDashboardRenderer.php:268
+msgid "Hits"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:178
+#: includes/Admin/HealthDashboardRenderer.php:269
+msgid "Bots"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:179
+#: includes/Admin/HealthDashboardRenderer.php:270
+msgid "Blocked"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:180
+msgid "Running..."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:181
+#: includes/Admin/HealthDashboardRenderer.php:397
+msgid "Theme"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:182
+#: includes/Admin/HealthDashboardRenderer.php:231
+msgid "ms"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:183
+#: includes/Admin/HealthDashboardRenderer.php:243
+msgid "MB"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:184
+#: includes/Admin/HealthDashboardRenderer.php:555
+#: includes/Admin/IntegrityTabRenderer.php:454
+msgid "KB"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:185
+msgid "hooks"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:187
+msgid "Baseline: %1$s ms | Peak RAM: %2$s MB | SQL: %3$s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:206
+msgid "Crash test finished."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:225
+msgid "Confirmation processed."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:244
+msgid "Rollback processed."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:264
+msgid "Log rotation completed. Removed %d expired or excess event rows."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:284
+msgid "Environment snapshot and active static asset tests refreshed."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:298
+#: includes/Admin/AdminPage.php:344
+#: includes/Admin/AdminPage.php:385
+#: includes/Admin/AdminPage.php:442
+#: includes/Admin/AdminPage.php:472
+#: includes/Admin/AdminPage.php:503
+#: includes/Admin/AdminPage.php:565
+#: includes/Admin/AdminPage.php:623
+#: includes/Admin/AdminPage.php:2087
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:299
+#: includes/Admin/AdminPage.php:345
+#: includes/Admin/AdminPage.php:386
+#: includes/Admin/AdminPage.php:443
+#: includes/Admin/AdminPage.php:473
+#: includes/Admin/AdminPage.php:504
+#: includes/Admin/AdminPage.php:566
+#: includes/Admin/AdminPage.php:624
+#: includes/Admin/AdminPage.php:687
+#: includes/Admin/AdminPage.php:2088
+#: includes/Core/SafeRollback.php:965
+msgid "Forbidden"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:328
+msgid "Server stack setting saved: %s."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:369
+msgid "Interface language updated: %s."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:409
+msgid "Shield preset action finished."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:428
+msgid "Shield disabled."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:458
+msgid "User-Agent whitelist processed."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:486
+#: includes/Core/Logger.php:488
+msgid "Load Radar module disabled."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:489
+msgid "Load Radar module enabled."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:518
+msgid "Load Radar sampling rate updated: 1 in %d requests."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:537
+msgid "Plugin & theme benchmark completed."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:553
+msgid "Background & database audit refreshed."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:579
+msgid "Integrity Watchdog daily monitoring disabled."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:582
+msgid "Integrity Watchdog enabled and initial baseline scan completed."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:604
+msgid "Integrity Watchdog scan finished: %d issue(s) require your review."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:609
+msgid "Integrity Watchdog scan finished with zero security alerts."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:644
+msgid "Accepted new SHA-256 baseline for: %s."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:649
+msgid "No monitored file baseline could be updated."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:670
+msgid "Approved current administrator roster (%d account(s))."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:686
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:712
+#: includes/Admin/AdminPage.php:1296
+msgid "v%s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:725
+msgid "Language:"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:738
+msgid "Apply"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:757
+msgid "PulseInspector Sections"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:762
+msgid "Health Dashboard"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:768
+#: includes/Modules/Shield/ShieldModule.php:47
+msgid "Shield at the Edge"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:774
+#: includes/Admin/IntegrityTabRenderer.php:66
+#: includes/Modules/Integrity/IntegrityModule.php:58
+msgid "Integrity Watchdog"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:780
+msgid "Diagnostics & Environment"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:786
+msgid "Event Log"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:831
+msgid "SafeRollback 10-Minute Confirmation Active"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:836
+msgid "New .htaccess rules passed the HTTP 200 loopback self-test. Check your site in another tab and confirm within %1$d min %2$02d sec, or PulseInspector will automatically restore your previous .htaccess."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:844
+msgid "One-time emergency rollback link:"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:845
+msgid "Trigger Emergency Rollback"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:855
+msgid "Everything works, confirm"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:864
+msgid "Rollback now"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:895
+msgid "One-Click Protection Level"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:895
+msgid "Choose a ready-made protection level. All .htaccess rules are written inside # BEGIN PulseInspector through SafeRollback with an automatic 5-second HTTP 200 self-test and 10-minute confirmation timer."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:898
+msgid "Cut bot CPU load before PHP starts while keeping search engines, WooCommerce checkout, and REST API safe."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:903
+msgid "Shield Active"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:908
+msgid "Disable Shield"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:912
+msgid "Shield Inactive"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:919
+msgid "Notice: .htaccess is either not writable or your active web server stack does not parse .htaccess. Check the Diagnostics & Environment tab before applying rules."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:942
+#: includes/Admin/AdminPage.php:1290
+#: includes/Admin/AdminPage.php:1749
+#: includes/Admin/IntegrityTabRenderer.php:735
+#: includes/Admin/IntegrityTabRenderer.php:749
+msgid "Active"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:961
+msgid "Reapply Preset"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:962
+msgid "Activate Preset"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:975
+msgid "Active Edge & PHP Protection Rules"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:982
+msgid "AI Crawlers & SEO Scrapers"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:982
+msgid "Blocks resource-heavy AI training bots and SEO scrapers (GPTBot, ClaudeBot, CCBot, Bytespider, Amazonbot, SemrushBot, AhrefsBot, MJ12bot, DotBot) at .htaccess level before PHP runs. Googlebot, Bingbot, and payment webhooks are never blocked."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:988
+msgid "Blocked via .htaccess (HTTP 403)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:988
+#: includes/Admin/AdminPage.php:1005
+#: includes/Admin/AdminPage.php:1030
+#: includes/Admin/AdminPage.php:1044
+#: includes/Admin/AdminPage.php:1065
+#: includes/Admin/AdminPage.php:1078
+#: includes/Admin/AdminPage.php:1118
+msgid "Off"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:995
+msgid "XML-RPC Protection"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:995
+msgid "xmlrpc.php is a frequent target for brute-force amplification and DDoS pingbacks. Full block returns HTTP 403 before PHP; Soft mode disables pingbacks and system.multicall in PHP."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1001
+msgid "Full Block via .htaccess (HTTP 403)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1003
+msgid "Soft Mode (Pingbacks & multicall disabled)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1013
+msgid "Search (?s=) & Filter Flood"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1014
+msgid "Stops abusive long search queries and excessive filter chains at .htaccess level while explicitly allowing WooCommerce cart, checkout, my-account, and /wp-json/ endpoints."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1030
+msgid "Active (WooCommerce & REST safe)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1037
+msgid "Uploads PHP Execution Block"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1037
+msgid "Prevents uploaded .php/.phtml/.phar files inside wp-content/uploads/ from executing even if an attacker manages to upload a malicious script."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1044
+msgid "Blocked via .htaccess"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1051
+msgid "Sensitive & Hidden Files"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1051
+msgid "Blocks direct web access to wp-config.php, hidden dotfiles (.env, .git), readme.html, and license.txt while keeping /.well-known/ open for SSL renewals."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1057
+msgid "Partial (Nginx serves static files)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1060
+msgid "Active Static Assets Probe detected that Nginx delivers static files (such as readme.html or license.txt) directly bypassing .htaccess. PHP files like wp-config.php remain protected by Apache/PHP, while blocking static files requires Nginx rules in your hosting panel."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1063
+msgid "Protected via .htaccess"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1071
+msgid "PHP-Layer Hardening"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1071
+msgid "Applied cleanly via WordPress hooks without modifying wp-config.php: disables the built-in theme/plugin code editor, hides WordPress generator version in HTML/RSS, and blocks ?author=N plus unauthenticated /wp/v2/users enumeration."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1078
+msgid "Active (File Editor, Version, User Enum)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1085
+msgid "Login Rate Limiter"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1085
+msgid "Tracks failed wp-login.php attempts per IP in lightweight WordPress transients using verified REMOTE_ADDR (never blindly trusting spoofable X-Forwarded-For). Your current administrator IP is automatically whitelisted."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1094
+msgid "Active (%1$d attempts / %2$d min)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1105
+msgid "Verified REMOTE_ADDR (auto-whitelisted): %s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1111
+msgid "Whitelisted admin IPs: %s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1129
+msgid "Bot User-Agent Whitelist"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1129
+msgid "Add any User-Agent fragments that must always be allowed through the AI/SEO bot filter (for example, an SEO tool you personally use). Googlebot, Bingbot, Applebot, DuckDuckBot, and payment webhooks are already protected by default."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1134
+msgid "Useful search engines (Googlebot, Bingbot, Applebot, DuckDuckBot) and payment webhooks are already protected by default — you do not need to enter them manually. Add only extra User-Agent tokens you want to allow (separated by commas or new lines). Example: AhrefsBot, SemrushBot, UptimeRobot"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1141
+msgid "Allowed User-Agent tokens"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1148
+msgid "Example: UptimeRobot, AhrefsBot"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1152
+msgid "Save Whitelist"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1179
+msgid "Hosting Environment"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1184
+msgid "Refresh Snapshot & Probes"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1193
+msgid "Web Server Stack"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1193
+msgid "Shows which web server handles incoming requests and PHP. Apache and OpenLiteSpeed support .htaccess rules directly; Pure Nginx ignores .htaccess. You can override auto-detection if your host hides headers."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1198
+msgid "Manual"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1203
+msgid "Auto-detected: %s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1216
+msgid ".htaccess supported for pre-PHP Shield rules"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1217
+msgid ".htaccess not natively parsed by this stack"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1225
+msgid "Server stack override"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1238
+#: includes/Admin/HealthDashboardRenderer.php:168
+msgid "Save"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1245
+msgid "Client Real IP (Proxy)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1245
+msgid "Checks whether WordPress receives the true visitor IP in REMOTE_ADDR or a proxy IP. Accurate client IP detection is essential so login protection does not accidentally block all visitors behind a reverse proxy."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1255
+#: includes/Admin/HealthDashboardRenderer.php:631
+#: includes/Admin/IntegrityTabRenderer.php:250
+msgid "Verified"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1257
+#: includes/Admin/HealthDashboardRenderer.php:590
+msgid "Review Needed"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1259
+msgid "CLI Context"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1271
+msgid "Cloudflare"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1271
+msgid "Detects whether traffic passes through the Cloudflare CDN/WAF proxy. Good to know when configuring IP headers and caching rules."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1275
+#: includes/Core/Environment.php:1189
+msgid "Detected"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1280
+#: includes/Core/Environment.php:1208
+msgid "Not Detected"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1286
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1286
+msgid "Detects an active WooCommerce store so PulseInspector can tailor memory recommendations and avoid breaking checkout or cart flows."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1303
+#: includes/Core/Environment.php:1131
+msgid "Not Active"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1309
+msgid "PHP & Limits"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1309
+msgid "Your PHP version, handler (LSAPI/PHP-FPM), and memory/time caps. If WP_MEMORY_LIMIT is 40M while PHP allows more, heavy admin tasks or builders may hit memory errors unless raised in wp-config.php."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1317
+msgid "PHP Handler: %s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1326
+msgid "PHP RAM: %1$s | WP_MEMORY_LIMIT: %2$s | Max Exec: %3$ds"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1336
+msgid "Low WP_MEMORY_LIMIT"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1338
+msgid "WordPress defaults to 40M on single-site installs. If you run heavy plugins or WooCommerce, consider defining WP_MEMORY_LIMIT as 128M or 256M in wp-config.php."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1345
+msgid "Upload: %1$s | Post: %2$s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1355
+msgid "WordPress & Database"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1355
+msgid "Confirms WordPress core version, MySQL/MariaDB server version, and that all three PulseInspector database tables exist cleanly."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1361
+msgid "WP %1$s | DB %2$s | Schema v%3$s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1384
+msgid ".htaccess Status"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1384
+msgid "Checks whether PHP can safely read and write your root .htaccess file. Writable status is required for SafeRollback and pre-PHP bot blocking."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1388
+msgid "Writable"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1390
+msgid "Not Writable"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1394
+msgid "PulseInspector Block Present"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1396
+msgid "No PulseInspector Block"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1412
+msgid "SafeRollback Engine"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1419
+msgid "Engine Status"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1419
+msgid "Reflects the live operational state of .htaccess rule writes (separate from planned crash-test runs). Ready means the engine is healthy and waiting for changes."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1425
+msgid "Ready (Idle)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1429
+msgid "Pending Confirmation"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1432
+msgid "Confirmed & Active"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1435
+msgid "Rolled Back"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1438
+msgid "Error"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1446
+msgid "Last Crash Test"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1446
+msgid "Outcome of the most recent planned SafeRollback crash test. Passing proves that an invalid .htaccess directive is caught and auto-reverted to the exact SHA-256."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1452
+msgid "Passed"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1458
+msgid "Caught HTTP %1$d & SHA-256 verified (%2$s)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1465
+msgid "Not Triggered / Failed"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1470
+msgid "HTTP %1$d received (%2$s)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1477
+msgid "Not run yet"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1483
+msgid "Last Rule Loopback HTTP"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1483
+msgid "HTTP status code returned by the 5-second loopback self-test during the most recent real rule application."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1488
+msgid "No rules applied yet"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1494
+msgid "Backup SHA-256"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1494
+msgid "Cryptographic SHA-256 fingerprint of your .htaccess captured right before the last SafeRollback write. Used to verify byte-for-byte restoration."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1500
+msgid "None yet"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1506
+msgid "Current .htaccess SHA-256"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1506
+msgid "Live SHA-256 checksum of .htaccess on disk. Matching the Backup SHA-256 confirms an exact restoration."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1512
+msgid "Unavailable"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1520
+msgid "Controlled SafeRollback Crash Test"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1522
+msgid "Backs up .htaccess with SHA-256, writes an intentionally invalid directive inside # BEGIN PulseInspector using flock(), runs a 5-second loopback self-test, expects HTTP 500, and automatically restores the exact original .htaccess."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1532
+msgid "Run Controlled Crash Test"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1542
+msgid "Server Speed & Acceleration Audit"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1549
+msgid "PHP OPcache"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1549
+msgid "Caches compiled PHP bytecode in RAM so WordPress does not re-parse PHP files on every visit. Healthy OPcache has plenty of free memory (<85% used), free script slots (<85%), and 0 OOM restarts."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1562
+msgid "Hit Rate: %1$s%% | Memory: %2$s / %3$s MB (%4$s%%)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1574
+msgid "Slots: %1$s / %2$s (%3$s%%) | OOM Restarts: %4$d"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1587
+msgid "php.ini Limit: %1$d MB | Max Accelerated Files: %2$s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1599
+msgid "Persistent Object Cache"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1599
+msgid "Stores repeated WordPress database query results in fast RAM (Redis or Memcached). Especially helpful for WooCommerce, logged-in users, and busy wp-admin screens."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1611
+msgid "Server extensions available: %s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1622
+msgid "Page Cache"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1622
+msgid "Serves pre-built HTML pages directly to visitors without booting PHP or querying MySQL. Checked via homepage loopback response headers."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1637
+msgid "Database Engine"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1637
+msgid "InnoDB uses row-level locking and crash recovery, keeping sites fast under concurrent visitors. Legacy MyISAM locks whole tables on every write and should be converted to InnoDB."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1649
+msgid "MyISAM tables: %s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1660
+msgid "WP-Cron Mode"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1660
+msgid "Controls how WordPress runs scheduled tasks (backups, updates, emails). Default WP-Cron fires during visitor requests; System Cron (DISABLE_WP_CRON = true) moves this to a background server schedule."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1676
+msgid "Active Static Assets Probe"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1682
+msgid "Last tested: %s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1694
+msgid "Static Delivery (Nginx Bypass)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1694
+msgid "Checks whether a front-end Nginx proxy serves CSS, images, and text files directly without passing them to Apache/.htaccess. Good for speed, and important because .htaccess static-file rules may be skipped by Nginx."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1698
+msgid "Nginx Serves Static Directly"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1700
+msgid "Static files are delivered by Nginx bypassing .htaccess (faster static delivery; configure browser cache/compression in hosting Nginx settings if needed)."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1703
+msgid "Served by Main Web Server"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1705
+msgid "Static assets pass through your primary web server stack."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1713
+msgid "Static Server header: %s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1723
+msgid "Text Compression"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1723
+msgid "Compresses CSS, JS, and text files using Brotli or Gzip before sending them to browsers, shrinking transfer sizes by 60-80%."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1736
+msgid "Text static assets are compressed in transit for faster page loads."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1737
+msgid "Neither Brotli nor Gzip Content-Encoding was returned on CSS/TXT probes. Enable Gzip or Brotli compression in your hosting panel."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1745
+msgid "Browser Caching"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1745
+msgid "Cache-Control / Expires headers tell visitors' browsers to reuse static assets locally instead of re-downloading them on every page view."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1755
+msgid "max-age: %s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1764
+msgid "No Cache-Control max-age or Expires header was detected on tested static files. Enabling browser caching reduces repeat requests."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1771
+msgid "HTTP Protocol"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1771
+msgid "Modern HTTP/2 and HTTP/3 (QUIC) protocols multiplex assets over a single connection, noticeably speeding up WordPress pages with many scripts and images."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1783
+msgid "Probed Files"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1803
+msgid "enc: %1$s | server: %2$s"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1837
+msgid "Core Event Log (%1$d / %2$d rows, %3$d-day retention)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1848
+msgid "Run Rotation Now"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1854
+msgid "No events recorded yet."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1864
+msgid "Time (%s)"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1869
+msgid "Severity"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1870
+msgid "Module"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1871
+msgid "Code"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1872
+msgid "Message"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:2012
+msgid "Local"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:2026
+msgid "%d days"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:2035
+msgid "%d hours"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:2042
+msgid "%d sec"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:2062
+msgid "Action Required"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:2069
+msgid "Attention Needed"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:2075
+msgid "Core Healthy"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:1762
+msgctxt "browser caching"
+msgid "Not Detected"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:125
+msgid "Health Verdicts & Quick Actions"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:126
+msgid "Translates server metrics into clear traffic-light verdicts with a concrete next step under each finding."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:131
+msgid "Shared-hosting health overview across Edge Shield, Load Radar, Background/DB, and Integrity."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:144
+msgid "Disable Load Radar"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:145
+msgid "Enable Load Radar"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:156
+msgid "Sampling 1 in:"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:196
+msgid "Load & Protection Trends"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:197
+msgid "Lightweight local SVG charts built from hourly aggregated buckets (14-day retention). Zero external CDNs and zero per-hit database writes."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:202
+msgid "Chart timeframe"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:204
+msgid "24 Hours"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:207
+msgid "7 Days"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:214
+msgid "Total Hits"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:218
+msgid "Bot Hits"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:222
+msgid "Blocked (PHP)"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:226
+msgid "Avg PHP Time"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:238
+msgid "Peak RAM"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:250
+msgid "Avg SQL Queries"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:266
+msgid "Traffic, Bots & Blocked Load"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:278
+msgid "Average PHP Time & Peak RAM"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:280
+msgid "PHP (ms)"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:281
+msgid "RAM (MB)"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:295
+msgid "Bucket 1: Traffic, Bots & Shield Savings"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:296
+msgid "Tracks hits to search (?s=), WooCommerce filters, wp-login.php, xmlrpc.php, admin-ajax.php, and suspicious bots in hourly buckets without per-hit DB writes."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:301
+msgid "Collecting"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:301
+msgid "Paused"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:308
+msgid "24h Search Queries"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:312
+msgid "24h WooCommerce Filter Hits"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:316
+msgid "24h wp-login.php / xmlrpc.php"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:324
+msgid "24h admin-ajax.php Hits"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:333
+msgid "Edge Shield Status"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:336
+msgid "Blocking bots before PHP"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:338
+msgid "Shield is off"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:340
+#: includes/Admin/HealthDashboardRenderer.php:881
+#: includes/Admin/HealthDashboardRenderer.php:891
+msgid "Go to Shield"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:354
+msgid "Bucket 2: Scripts, Memory & Plugins"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:355
+msgid "Passively samples 1 in N visits for PHP time, peak RAM, and SQL count. Click Benchmark Plugins Now for an on-demand breakdown of active plugins and theme weight."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:363
+msgid "Benchmark Plugins Now"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:371
+msgid "No plugin benchmark recorded yet. Click \"Benchmark Plugins Now\" to inspect active plugins and theme overhead in % and ms."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:378
+msgid "Baseline: %1$s ms | Peak RAM: %2$s MB | SQL: %3$d (%4$s)"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:405
+msgid "%1$s%% (~%2$s ms | %3$d hooks)"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:433
+msgid "Bucket 3: Background & Database"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:434
+msgid "Checks wp_options autoload weight (healthy norm: under 800 KB / 1 MB), overdue wp-cron events, WooCommerce Action Scheduler queue, and admin-ajax.php activity. Cached for 10 minutes."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:442
+msgid "Refresh Audit"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:453
+msgid "Autoload Weight (wp_options)"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:454
+msgid "Autoloaded options are loaded into RAM on EVERY WordPress request. Keeping total weight under 800 KB keeps TTFB fast on shared hosting."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:468
+msgid "%s KB (norm < 800 KB)"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:477
+msgid "%d autoloaded options"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:488
+msgid "Overdue WP-Cron Tasks"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:489
+msgid "Scheduled WordPress jobs more than 5 minutes behind schedule. Overdue tasks signal cron congestion or disabled server cron."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:502
+msgid "%1$d overdue / %2$d total"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:516
+msgid "Action Scheduler Queue"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:527
+msgid "Pending: %1$d | Overdue: %2$d | Failed: %3$d"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:535
+msgid "Not installed (WooCommerce inactive)"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:543
+msgid "Top 10 Heaviest Autoload Options"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:547
+msgid "Option Name"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:548
+#: includes/Admin/IntegrityTabRenderer.php:439
+msgid "Size"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:573
+msgid "Bucket 4: Integrity Watchdog"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:574
+msgid "Live security integrity status across WordPress core checksums, critical file SHA-256 baselines, uploads/ PHP scanning, administrator accounts, and PHP ini directives."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:582
+#: includes/Admin/IntegrityTabRenderer.php:138
+msgid "Not Scanned Yet"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:586
+#: includes/Admin/IntegrityTabRenderer.php:144
+msgid "%d Issue(s) Found"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:592
+#: includes/Admin/IntegrityTabRenderer.php:158
+msgid "All Checks Clean"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:616
+msgid "Critical Files & Perms"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:623
+msgid "%d Changed / Missing"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:629
+#: includes/Admin/IntegrityTabRenderer.php:248
+msgid "Review Permissions"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:636
+#: includes/Admin/IntegrityTabRenderer.php:164
+msgid "PHP Files in Uploads"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:643
+#: includes/Admin/IntegrityTabRenderer.php:400
+msgid "%d PHP File(s) Found"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:649
+#: includes/Admin/IntegrityTabRenderer.php:407
+msgid "Clean (0 PHP Files)"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:654
+#: includes/Admin/HealthDashboardRenderer.php:742
+#: includes/Admin/IntegrityTabRenderer.php:492
+msgid "Administrator Accounts"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:662
+#: includes/Admin/IntegrityTabRenderer.php:504
+msgid "%d Unapproved Admin(s)"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:668
+#: includes/Admin/IntegrityTabRenderer.php:509
+msgid "Roster Approved"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:673
+#: includes/Admin/IntegrityTabRenderer.php:611
+msgid "WordPress Core Checksums"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:676
+#: includes/Admin/IntegrityTabRenderer.php:619
+msgid "Core Verified"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:678
+#: includes/Admin/IntegrityTabRenderer.php:621
+msgid "Mismatch Detected"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:680
+#: includes/Admin/IntegrityTabRenderer.php:623
+msgid "Partial Verification"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:682
+#: includes/Admin/IntegrityTabRenderer.php:625
+msgid "API Unavailable / Unlisted Build"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:687
+#: includes/Admin/IntegrityTabRenderer.php:713
+msgid "Dangerous PHP Directives"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:690
+#: includes/Admin/IntegrityTabRenderer.php:721
+msgid "Directive Configured"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:692
+#: includes/Admin/IntegrityTabRenderer.php:723
+msgid "Clean (None Set)"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:701
+#: includes/Admin/HealthDashboardRenderer.php:802
+#: includes/Admin/HealthDashboardRenderer.php:819
+#: includes/Admin/HealthDashboardRenderer.php:834
+#: includes/Admin/HealthDashboardRenderer.php:844
+#: includes/Admin/HealthDashboardRenderer.php:854
+#: includes/Admin/HealthDashboardRenderer.php:871
+msgid "Go to Integrity Watchdog"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:708
+#: includes/Admin/IntegrityTabRenderer.php:76
+msgid "Last scan: %s"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:719
+msgid "wp-config.php"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:726
+msgid "Insecure Permissions"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:729
+msgid "Writable by Group"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:732
+msgid "Present"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:737
+msgid "Not found in ABSPATH"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:746
+#: includes/Admin/IntegrityTabRenderer.php:123
+msgid "Watchdog Module"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:749
+#: includes/Admin/IntegrityTabRenderer.php:128
+msgid "Active (Daily Cron)"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:749
+#: includes/Admin/IntegrityTabRenderer.php:128
+msgid "Paused (Manual Only)"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:758
+msgid "Open Integrity Watchdog"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:796
+msgid "Executable PHP Found in Uploads"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:799
+msgid "Integrity Watchdog detected %d PHP file(s) inside wp-content/uploads/. Inspect and remove unauthorized scripts immediately."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:813
+msgid "Unapproved Administrator Account"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:816
+msgid "%d new administrator account(s) are not in your approved list. Verify under Users or approve the updated roster."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:828
+msgid "Critical File Baseline Changed"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:831
+msgid "%d monitored critical file(s) (.htaccess, wp-config.php, or index.php) differ from their SHA-256 baseline."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:842
+msgid "Dangerous PHP Directive Active"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:843
+msgid "auto_prepend_file or auto_append_file is configured in PHP. Verify it belongs to your host and is not a persistent backdoor."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:852
+msgid "WordPress Core File Mismatch"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:853
+msgid "One or more WordPress core files do not match official WordPress.org checksums. Review the Integrity Watchdog report."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:865
+msgid "Insecure wp-config.php Permissions"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:868
+msgid "wp-config.php currently has permissive rights (%s). Change permissions to 0640 or 0600 in your hosting file manager or via chmod."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:879
+msgid "Confirm Recent .htaccess Changes"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:880
+msgid "SafeRollback is waiting for your confirmation within the 10-minute safety window."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:889
+msgid "Edge Shield Is Disabled"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:890
+msgid "AI crawlers and xmlrpc.php bots can still reach PHP. Enable the Recommended preset in 1 click to cut CPU load."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:897
+msgid "Edge Shield Active"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:898
+msgid "Aggressive AI/SEO bots and risky endpoints are filtered before PHP boots."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:909
+msgid "Heavy Autoload in wp_options"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:912
+msgid "Your autoloaded wp_options weigh %s KB (recommended under 800 KB). Review the Top 10 heaviest options below."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:921
+msgid "Database Autoload Is Healthy"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:924
+msgid "Total autoloaded wp_options weight is %s KB — well within the 800 KB shared-hosting norm."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:936
+msgid "Overdue WP-Cron Jobs Detected"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:939
+msgid "%d scheduled WordPress task(s) are overdue. Check your server cron configuration in Diagnostics."
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:942
+msgid "Open Diagnostics"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:951
+msgid "PHP OPcache Needs Attention"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:953
+msgid "Open Speed Audit"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:961
+msgid "Load Radar Is Paused"
+msgstr ""
+
+#: includes/Admin/HealthDashboardRenderer.php:962
+msgid "Enable Load Radar above to start collecting hourly traffic, bot, PHP time, and RAM graphs with zero per-hit DB writes."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:67
+msgid "Monitors WordPress core checksums, critical config files (.htaccess, wp-config.php, index.php), unexpected PHP files in uploads/, administrator accounts, and dangerous PHP directives."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:80
+msgid "No integrity scan has been recorded yet."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:87
+msgid "Next daily scan: %s"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:100
+msgid "Run Integrity Scan Now"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:112
+msgid "Disable Daily Watchdog"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:113
+msgid "Enable Daily Watchdog"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:134
+msgid "Overall Integrity"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:153
+msgid "%d Warning(s)"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:176
+msgid "Unapproved Admins"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:192
+msgid "Click \"Run Integrity Scan Now\" above to record SHA-256 baselines for .htaccess, wp-config.php, and index.php, verify WordPress core files, scan wp-content/uploads/ for hidden PHP scripts, and snapshot your administrator roster."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:238
+msgid "Critical Files & Permissions"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:239
+msgid "Tracks SHA-256 checksums of .htaccess, wp-config.php, and root index.php in {prefix}pulseinspector_file_hashes, plus checks POSIX write permissions. Legitimate SafeRollback updates sync .htaccess automatically."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:246
+msgid "Attention Required"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:259
+msgid "File"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:260
+msgid "Hash Status"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:261
+msgid "Permissions"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:262
+msgid "Action"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:290
+msgid "Matches Baseline"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:292
+#: includes/Admin/IntegrityTabRenderer.php:440
+msgid "Modified"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:294
+msgid "Missing"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:308
+msgid "World-writable! Set to %s."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:321
+msgid "Group-writable. Recommended: %s."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:342
+msgid "Accept as New Baseline"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:361
+msgid "Accept All as New Baseline"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:388
+msgid "PHP Files in Uploads Directory"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:389
+msgid "Recursively checks wp-content/uploads/ for executable PHP scripts (.php, .phtml, .phar, .php5/7/8) without following symlinks. Uploads should normally hold only media files."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:405
+msgid "Partial Scan"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:417
+msgid "Inspected %1$s filesystem entries in %2$d ms."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:426
+msgid "Scan stopped early to protect shared-hosting CPU limits (15,000 entries or 5s cap reached)."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:432
+msgid "Executable PHP scripts inside wp-content/uploads/ are a common indicator of backdoors or malicious uploads. Inspect each file carefully and delete unauthorized scripts via your hosting file manager or SSH."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:438
+msgid "Relative Path"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:462
+msgid "No executable PHP scripts were found in wp-content/uploads/."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:493
+msgid "Alerts you whenever a new WordPress user is granted the Administrator role outside your approved roster."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:517
+msgid "One or more administrator accounts are not in your approved baseline. If you did not create them, remove them immediately under Users and rotate all passwords."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:524
+msgid "ID"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:525
+msgid "Username"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:526
+msgid "Status"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:545
+msgid "Unapproved (New)"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:547
+msgid "Approved"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:568
+msgid "Previously approved admins removed: %s"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:581
+msgid "Approve Current Admin List"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:612
+msgid "Compares your WordPress core files against official reference checksums published by WordPress.org (cached for 12 hours). Modified core files can indicate tampering or an incomplete update."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:635
+msgid "Installed WordPress: %1$s (%2$s)"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:646
+msgid "WordPress.org does not publish official checksums for this exact build/locale yet (typical for development, nightly, or brand-new releases). All other local Integrity Watchdog checks remain fully active."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:648
+msgid "Could not reach api.wordpress.org within the 10-second timeout. Your local critical-file, uploads, administrator, and PHP directive checks still completed normally."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:657
+msgid "Verified %s WordPress core files against official WordPress.org checksums with zero mismatches."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:667
+msgid "Checked %1$s files: %2$d modified, %3$d missing."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:676
+msgid "Modified Core Files"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:685
+msgid "Missing Core Files"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:714
+msgid "Checks ini_get(\"auto_prepend_file\") and ini_get(\"auto_append_file\"). Attackers often abuse .user.ini or php.ini to silently inject malware into every PHP request."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:738
+msgid "Verify that this file belongs to a trusted WAF or host module. Unknown auto_prepend_file entries in .user.ini or php.ini are frequently used for persistent PHP backdoors."
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:741
+#: includes/Admin/IntegrityTabRenderer.php:755
+msgid "Not Set"
+msgstr ""
+
+#: includes/Admin/IntegrityTabRenderer.php:752
+msgid "Verify that this file is intentional. Unexpected auto_append_file directives can inject spam or malware into every HTML response."
+msgstr ""
+
+#: includes/Admin/RestController.php:145
+msgid "Authentication required."
+msgstr ""
+
+#: includes/Admin/RestController.php:153
+msgid "You do not have permission to access PulseInspector endpoints."
+msgstr ""
+
+#: includes/Admin/RestController.php:162
+msgid "Missing or invalid security nonce."
+msgstr ""
+
+#: includes/Core/Activator.php:133
+msgid "PulseInspector could not be activated because your PHP or WordPress version is below the minimum requirement."
+msgstr ""
+
+#: includes/Core/Activator.php:134
+msgid "Plugin Activation Error"
+msgstr ""
+
+#: includes/Core/Environment.php:59
+msgid "Auto-detect (Recommended)"
+msgstr ""
+
+#: includes/Core/Environment.php:100
+#: includes/Core/Environment.php:103
+msgid "Unknown"
+msgstr ""
+
+#: includes/Core/Environment.php:316
+msgid "Checked from CLI. Open this page in a browser to inspect real visitor IP forwarding."
+msgstr ""
+
+#: includes/Core/Environment.php:360
+msgid "REMOTE_ADDR is a private/local IP with no proxy headers. Check local or reverse-proxy IP forwarding."
+msgstr ""
+
+#: includes/Core/Environment.php:371
+msgid "Direct public REMOTE_ADDR detected with no proxy override needed."
+msgstr ""
+
+#: includes/Core/Environment.php:388
+msgid "Reverse proxy already restores the real visitor IP into REMOTE_ADDR (matches %s). Safe for login rate limiting."
+msgstr ""
+
+#: includes/Core/Environment.php:404
+msgid "REMOTE_ADDR (%1$s) is a local proxy IP while %2$s reports %3$s. Configure mod_remoteip/real_ip or trusted proxy mode before strict IP blocking."
+msgstr ""
+
+#: includes/Core/Environment.php:421
+msgid "REMOTE_ADDR (%1$s) differs from %2$s (%3$s). If behind Cloudflare/CDN, verify trusted proxy IP restoration so visitors are not grouped under one proxy IP."
+msgstr ""
+
+#: includes/Core/Environment.php:926
+msgid "Not detected"
+msgstr ""
+
+#: includes/Core/Environment.php:965
+msgid "Disabled"
+msgstr ""
+
+#: includes/Core/Environment.php:969
+msgid "Enable PHP OPcache in your hosting control panel with at least %1$d MB memory (based on your site profile and %2$d active plugins). OPcache typically cuts PHP execution time by 30-50%%."
+msgstr ""
+
+#: includes/Core/Environment.php:989
+msgid "Configured opcache.memory_consumption is %1$d MB; consider increasing it to %2$d MB in your hosting panel."
+msgstr ""
+
+#: includes/Core/Environment.php:995
+msgid "Live OPcache metrics (hit rate / OOM restarts) are restricted by your hosting provider; showing php.ini limits instead."
+msgstr ""
+
+#: includes/Core/Environment.php:1001
+msgid "Enabled (ini limits only)"
+msgstr ""
+
+#: includes/Core/Environment.php:1034
+msgid "OPcache memory pressure detected (%1$s%% used, %2$d OOM restarts). Increase opcache.memory_consumption to %3$d MB in your hosting panel."
+msgstr ""
+
+#: includes/Core/Environment.php:1045
+msgid "OPcache script slots are nearly full (%1$s%% used). Increase opcache.max_accelerated_files to at least %2$d."
+msgstr ""
+
+#: includes/Core/Environment.php:1057
+msgid "Enabled (Tuning Needed)"
+msgstr ""
+
+#: includes/Core/Environment.php:1057
+msgid "Enabled & Healthy"
+msgstr ""
+
+#: includes/Core/Environment.php:1070
+msgid "OPcache has comfortable memory headroom and script slot capacity. No changes needed."
+msgstr ""
+
+#: includes/Core/Environment.php:1098
+msgid "External Object Cache"
+msgstr ""
+
+#: includes/Core/Environment.php:1110
+msgid "Active (%s)"
+msgstr ""
+
+#: includes/Core/Environment.php:1114
+msgid "Persistent Object Cache is active, reducing repeated SQL queries on every page load."
+msgstr ""
+
+#: includes/Core/Environment.php:1121
+msgid "Not active yet, but PHP supports %s on this server. Enabling Redis or Memcached in your hosting panel can significantly reduce MySQL load."
+msgstr ""
+
+#: includes/Core/Environment.php:1125
+msgid "Not active and neither Redis nor Memcached PHP extensions were detected. This is normal on entry-level shared hosting."
+msgstr ""
+
+#: includes/Core/Environment.php:1131
+msgid "Drop-in Present (Inactive)"
+msgstr ""
+
+#: includes/Core/Environment.php:1191
+msgid "Full-page caching headers were detected on your homepage, which shields PHP and MySQL from anonymous traffic spikes."
+msgstr ""
+
+#: includes/Core/Environment.php:1199
+msgid "WP_CACHE Enabled (No Cache Header)"
+msgstr ""
+
+#: includes/Core/Environment.php:1201
+msgid "WP_CACHE is enabled in wp-config.php, though no explicit cache HIT header was observed on the loopback check. Verify your caching plugin is active."
+msgstr ""
+
+#: includes/Core/Environment.php:1210
+msgid "No server or plugin page cache header was detected on the homepage. Enabling a lightweight page cache dramatically reduces shared-hosting CPU usage."
+msgstr ""
+
+#: includes/Core/Environment.php:1287
+msgid "%1$d InnoDB / %2$d MyISAM"
+msgstr ""
+
+#: includes/Core/Environment.php:1291
+msgid "Legacy MyISAM tables lock the entire table on every write and lack crash recovery. Converting them to InnoDB improves concurrency and reliability."
+msgstr ""
+
+#: includes/Core/Environment.php:1303
+msgid "All %d tables use InnoDB"
+msgstr ""
+
+#: includes/Core/Environment.php:1306
+msgid "All database tables use InnoDB with row-level locking and crash safety."
+msgstr ""
+
+#: includes/Core/Environment.php:1328
+msgid "System Cron Mode (DISABLE_WP_CRON = true)"
+msgstr ""
+
+#: includes/Core/Environment.php:1329
+msgid "Scheduled tasks are offloaded from visitor page loads. Ensure a real server cron job calls wp-cron.php every 5-15 minutes."
+msgstr ""
+
+#: includes/Core/Environment.php:1337
+msgid "Alternate WP-Cron Mode"
+msgstr ""
+
+#: includes/Core/Environment.php:1338
+msgid "ALTERNATE_WP_CRON is enabled (uses browser redirects). Switching to a real server cron job with DISABLE_WP_CRON is cleaner for visitors and SEO."
+msgstr ""
+
+#: includes/Core/Environment.php:1345
+msgid "Default WP-Cron (Visitor-Triggered)"
+msgstr ""
+
+#: includes/Core/Environment.php:1346
+msgid "WordPress triggers scheduled jobs during normal visitor requests. On busy or low-CPU shared hosting, moving to a real server cron job (DISABLE_WP_CRON = true) prevents random latency spikes."
+msgstr ""
+
+#: includes/Core/I18n.php:56
+msgid "Auto (WordPress language)"
+msgstr ""
+
+#: includes/Core/Logger.php:363
+msgid "PulseInspector v%s activated."
+msgstr ""
+
+#: includes/Core/Logger.php:367
+msgid "PulseInspector plugin activated."
+msgstr ""
+
+#: includes/Core/Logger.php:371
+msgid "PulseInspector plugin deactivated."
+msgstr ""
+
+#: includes/Core/Logger.php:380
+msgid "Loopback self-test returned HTTP %d. Automatic .htaccess rollback verified via SHA-256."
+msgstr ""
+
+#: includes/Core/Logger.php:385
+msgid "Loopback self-test returned HTTP %d. Automatic rollback attempted (SHA-256 verification failed)."
+msgstr ""
+
+#: includes/Core/Logger.php:391
+msgid "Rules written to .htaccess and loopback returned HTTP 200. Awaiting 10-minute confirmation."
+msgstr ""
+
+#: includes/Core/Logger.php:395
+msgid "Pending .htaccess changes confirmed by administrator."
+msgstr ""
+
+#: includes/Core/Logger.php:402
+msgid "Controlled SafeRollback crash test passed (caught HTTP %d, SHA-256 verified)."
+msgstr ""
+
+#: includes/Core/Logger.php:411
+msgid "Controlled SafeRollback crash test did not trigger rollback (HTTP %d)."
+msgstr ""
+
+#: includes/Core/Logger.php:417
+msgid "Administrator manually rolled back .htaccess to the previous SHA-256 backup."
+msgstr ""
+
+#: includes/Core/Logger.php:421
+msgid "10-minute confirmation timer expired. SafeRollback automatically restored the previous .htaccess."
+msgstr ""
+
+#: includes/Core/Logger.php:425
+msgid "SafeRollback restored .htaccess via one-time emergency rollback token."
+msgstr ""
+
+#: includes/Core/Logger.php:429
+msgid "Unconfirmed .htaccess changes were rolled back on plugin deactivation."
+msgstr ""
+
+#: includes/Core/Logger.php:433
+msgid "Crash test directive cleaned up and original .htaccess restored."
+msgstr ""
+
+#: includes/Core/Logger.php:442
+msgid "Server stack setting updated to %s."
+msgstr ""
+
+#: includes/Core/Logger.php:448
+msgid "Shield preset \"Soft (Compatible)\" applied via SafeRollback (awaiting 10-minute confirmation)."
+msgstr ""
+
+#: includes/Core/Logger.php:452
+msgid "Shield preset \"Optimal for Shared Hosting (Recommended)\" applied via SafeRollback (awaiting 10-minute confirmation)."
+msgstr ""
+
+#: includes/Core/Logger.php:456
+msgid "Shield preset \"Strict\" applied via SafeRollback (awaiting 10-minute confirmation)."
+msgstr ""
+
+#: includes/Core/Logger.php:463
+msgid "Updated Shield User-Agent whitelist (%d entries)."
+msgstr ""
+
+#: includes/Core/Logger.php:469
+msgid "Shield module disabled and PulseInspector .htaccess block removed."
+msgstr ""
+
+#: includes/Core/Logger.php:477
+msgid "Temporarily locked an IP after %1$d failed login attempts (%2$d min)."
+msgstr ""
+
+#: includes/Core/Logger.php:484
+msgid "Load Radar module enabled (hourly traffic aggregation and sampling active)."
+msgstr ""
+
+#: includes/Core/Logger.php:496
+msgid "Plugin benchmark completed (%1$d active plugins analyzed, %2$s ms total baseline)."
+msgstr ""
+
+#: includes/Core/Logger.php:506
+msgid "Background & DB audit refreshed (autoload weight: %s KB)."
+msgstr ""
+
+#: includes/Core/Logger.php:512
+msgid "Integrity Watchdog module enabled (daily scanning active)."
+msgstr ""
+
+#: includes/Core/Logger.php:516
+msgid "Integrity Watchdog module disabled."
+msgstr ""
+
+#: includes/Core/Logger.php:520
+msgid "Integrity scan completed with no critical anomalies detected."
+msgstr ""
+
+#: includes/Core/Logger.php:527
+msgid "Integrity scan finished with %d warning or critical finding(s)."
+msgstr ""
+
+#: includes/Core/Logger.php:533
+msgid "Administrator accepted current critical file SHA-256 hashes as the new baseline."
+msgstr ""
+
+#: includes/Core/Logger.php:540
+msgid "Administrator approved the current list of %d administrator account(s)."
+msgstr ""
+
+#: includes/Core/Logger.php:548
+msgid "Opt-In telemetry preference set to Enabled (outbound transmission remains disabled in MVP v1.0)."
+msgstr ""
+
+#: includes/Core/Logger.php:549
+msgid "Opt-In telemetry preference set to Disabled."
+msgstr ""
+
+#: includes/Core/Logger.php:553
+msgid "Refused to access .htaccess outside ABSPATH or via symlink."
+msgstr ""
+
+#: includes/Core/Logger.php:557
+msgid "Target .htaccess file is not writable."
+msgstr ""
+
+#: includes/Core/Logger.php:561
+msgid "Failed to read .htaccess before applying rules."
+msgstr ""
+
+#: includes/Core/Logger.php:565
+msgid "Atomic flock() write to .htaccess failed."
+msgstr ""
+
+#: includes/Core/Logger.php:579
+msgid "Core"
+msgstr ""
+
+#: includes/Core/Logger.php:581
+msgid "Shield"
+msgstr ""
+
+#: includes/Core/Logger.php:582
+msgid "Radar"
+msgstr ""
+
+#: includes/Core/Logger.php:583
+msgid "Integrity"
+msgstr ""
+
+#: includes/Core/Logger.php:584
+msgid "Telemetry"
+msgstr ""
+
+#: includes/Core/Logger.php:585
+msgid "Admin"
+msgstr ""
+
+#: includes/Core/Logger.php:601
+msgid "INFO"
+msgstr ""
+
+#: includes/Core/Logger.php:602
+msgid "WARN"
+msgstr ""
+
+#: includes/Core/Logger.php:603
+msgid "ERROR"
+msgstr ""
+
+#: includes/Core/Logger.php:604
+msgid "CRIT"
+msgstr ""
+
+#: includes/Core/SafeRollback.php:327
+msgid "Invalid .htaccess path: must reside directly inside ABSPATH and must not be a symlink."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:338
+msgid "Another .htaccess modification is already in progress. Please try again in a few seconds."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:374
+msgid "The .htaccess file is not writable by PHP."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:386
+msgid "Failed to read existing .htaccess content."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:443
+msgid "Atomic write to .htaccess failed."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:598
+msgid "Loopback self-test returned HTTP %d instead of 200."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:622
+msgid "There are no pending .htaccess changes to confirm."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:656
+msgid "Pending .htaccess changes have been confirmed."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:679
+msgid "No valid backup snapshot is available for rollback."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:734
+msgid "The .htaccess file has been rolled back and verified via SHA-256."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:735
+msgid "Rollback attempted, but SHA-256 verification failed. Please inspect .htaccess."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:751
+msgid "Crash test aborted: invalid .htaccess path."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:825
+msgid "Crash test PASSED: loopback caught HTTP %d and auto-rolled back .htaccess to its exact original SHA-256."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:828
+msgid "Crash test caught failure, but post-rollback SHA-256 mismatch occurred."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:853
+msgid "Web server returned HTTP 200 despite an invalid .htaccess directive (likely Nginx or AllowOverride None). Original .htaccess was safely restored."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:868
+msgid "Crash test could not execute."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:964
+msgid "You do not have permission to perform an emergency rollback."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:973
+msgid "Security verification failed for emergency rollback."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:974
+msgid "Invalid Nonce"
+msgstr ""
+
+#: includes/Core/SafeRollback.php:995
+msgid "Emergency rollback token is invalid, expired, or already used."
+msgstr ""
+
+#: includes/Core/SafeRollback.php:1009
+msgid "Emergency rollback completed."
+msgstr ""
+
+#: includes/Modules/Radar/RadarModule.php:57
+msgid "Load Radar"
+msgstr ""
+
+#: includes/Modules/Shield/Hardening.php:123
+msgid "User enumeration via REST API is restricted for unauthenticated visitors."
+msgstr ""
+
+#: includes/Modules/Shield/LoginLimiter.php:149
+msgid "Too many failed login attempts from your IP address. Please try again in %d minute(s)."
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:85
+msgid "Soft (Compatible)"
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:86
+msgid "Safest"
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:87
+msgid "Blocks aggressive AI/SEO bots, protects wp-content/uploads and sensitive files, disables XML-RPC pingbacks softly, enables PHP hardening, and limits login brute force (7 attempts)."
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:106
+msgid "Optimal for Shared Hosting (Recommended)"
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:107
+msgid "Recommended"
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:108
+msgid "Best CPU/RAM savings: blocks AI/SEO crawlers, returns HTTP 403 for /xmlrpc.php before PHP, stops search (?s=) floods safely for WooCommerce and REST API, hardens PHP, and limits logins (5 attempts)."
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:127
+msgid "Strict"
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:128
+msgid "Maximum"
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:129
+msgid "Everything in Optimal plus blocks empty User-Agent POST to login/comments, filters obvious exploit query probes before PHP, and enforces stricter login lockouts (3 attempts / 30 min)."
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:161
+msgid "Invalid protection preset selected."
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:198
+msgid "Preset was NOT activated because SafeRollback self-test failed: %s"
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:199
+msgid "Unknown error"
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:227
+msgid "Shield preset \"%s\" is now active! Please verify your site and confirm within 10 minutes to keep the changes."
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:256
+msgid "Whitelist was not applied because SafeRollback self-test failed: %s"
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:276
+msgid "User-Agent whitelist saved and .htaccess updated via SafeRollback. Please confirm within 10 minutes."
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:277
+msgid "User-Agent whitelist saved. It will take effect when you enable a Shield preset."
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:305
+msgid "Shield module disabled and PulseInspector .htaccess rules cleanly removed."
+msgstr ""
+
+#: includes/Modules/Shield/ShieldModule.php:306
+msgid "Shield module disabled, but .htaccess could not be updated automatically."
+msgstr ""
+
+#: includes/Modules/Telemetry/TelemetryModule.php:46
+msgid "Opt-In Telemetry"
+msgstr ""
